@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ruso_vatz</title>
+<meta name="description" content="links to ruso vatz">
+<link rel="icon" href="data:,">
+<style>
+  html { background: #fff; color: #000; color-scheme: light; -webkit-text-size-adjust: 100%; }
+  body { font: 16px/1.4 "Courier New", Courier, monospace; max-width: 80ch; margin: 0; padding: 16px; box-sizing: border-box; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { margin: 0 0 0.7em; }
+  a { color: #000; overflow-wrap: anywhere; }
+  a:hover, a:focus-visible { background: #000; color: #fff; outline: none; }
+</style>
+</head>
+<body>
+
+<ul>
+  <li><a href="https://www.instagram.com/ruso_vatz/">instagram.com/ruso_vatz</a></li>
+  <li><a href="https://ruso-vatz.bandcamp.com">ruso-vatz.bandcamp.com</a></li>
+  <li><a href="https://soundcloud.com/vaclibbat">soundcloud.com/vaclibbat</a></li>
+</ul>
+
+</body>
+</html>
